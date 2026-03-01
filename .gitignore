@@ -1,0 +1,22 @@
+# Dart
+.dart_tool/
+.packages
+.build/
+
+# Documentation
+doc/api/
+
+# Environment Variables
+.env*
+
+# IntelliJ
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# Mac
+.DS_Store
+
+
+
