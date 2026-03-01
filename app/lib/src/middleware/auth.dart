@@ -9,7 +9,7 @@ Middleware authMiddleware() {
       if (req.url.path == 'health') return inner(req);
 
       final key = req.headers['X-API-Key'];
-      final keys = (const bool.hasEnvironment ? String.fromEnvironment('API_KEYS') : raw);
+      final keys = (const bool.hasEnvironment('API_KEYS') ? String.fromEnvironment('API_KEYS') : raw);
       final envKeys = (keys.isEmpty ? (const []) : keys.split(':')).toSet();
 
       if (envKeys.isEmpty) {
