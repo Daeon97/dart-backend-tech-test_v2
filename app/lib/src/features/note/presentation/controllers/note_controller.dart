@@ -32,7 +32,6 @@ final class NoteController {
     title = (title as String).trim();
     content = (content as String).trim();
 
-    // [createNote] could throw. Consider using a try-catch block
     final note = await _noteService.createNote(
       title: title,
       content: content,
@@ -62,7 +61,6 @@ final class NoteController {
       return limitQueryParameterValidationResult;
     }
 
-    // [listNotes] could throw. Consider using a try-catch block
     final listNotes = await _noteService.listNotes(
       page: int.parse(page),
       limit: int.parse(limit),
@@ -77,7 +75,6 @@ final class NoteController {
 
   /// Gets a single note by its ID
   Future<Response> getNote(Request request, String id) async {
-    // [getNote] could throw. Consider using a try-catch block
     final note = await _noteService.getNote(id);
 
     if (note == null) return _notFound('Note not found');
@@ -101,7 +98,6 @@ final class NoteController {
     title = (title as String).trim();
     content = (content as String).trim();
 
-    // [updateNote] could throw. Consider using a try-catch block
     final note = await _noteService.updateNote(
       id: id,
       title: title,
@@ -115,7 +111,6 @@ final class NoteController {
 
   /// Deletes a note by its ID
   Future<Response> deleteNote(Request request, String id) async {
-    // [deleteNote] could throw. Consider using a try-catch block
     final note = await _noteService.deleteNote(id);
 
     if (note == null) return _notFound('Note not found');

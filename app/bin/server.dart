@@ -8,15 +8,7 @@ import 'package:shelf/shelf.dart';
 import 'package:shelf/shelf_io.dart' as io;
 
 void main(List<String> args) async {
-  final port = int.tryParse(Platform.environment['PORT'] ?? '8080') ?? 8080;
-
-  // // Healthcheck
-  // appRouter.get('/health', (Request req) async {
-  //   return Response.ok('ok', headers: {'content-type': 'text/plain'});
-  // });
-  //
-  // // Feature flags
-  // appRouter.get('/v1/feature-flags', FeatureFlagsService.handleGet);
+  final port = int.tryParse(_port) ?? 8080;
 
   // Pipeline
   final handler = const Pipeline()
@@ -26,5 +18,7 @@ void main(List<String> args) async {
       .addHandler(appRouter.call);
 
   final server = await io.serve(handler, InternetAddress.anyIPv4, port);
-  print('🚀 Server listening on port ${server.port}');
+  stdout.writeln('🚀 Server listening on port ${server.port}');
 }
+
+String get _port => Platform.environment['PORT'] ?? '8080';

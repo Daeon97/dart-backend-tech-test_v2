@@ -9,6 +9,8 @@ Middleware authMiddleware() =>
       // Allow health route without authentication
       if (request.url.path == 'health') return handler(request);
 
+      stdout.writeln('Request URL path is ${request.url.path}');
+
       final suppliedAPIKey = request.headers['X-API-Key'];
 
       final availableAPIKeys = switch (environmentAPIKeys?.isNotEmpty ??
