@@ -167,7 +167,7 @@ final class NoteController {
   );
 
   Response _notFound(String message) => Response.notFound(
-    {'message': message},
+    jsonEncode({'message': message}),
     headers: _contentTypeApplicationJSONHeader,
   );
 
@@ -226,14 +226,14 @@ final class NoteController {
     }
 
     if (limitNumber > 20) {
-      return _badRequest('Kindly specify a limit less than 20');
+      return _badRequest('Kindly specify a limit less than or equal to 20');
     }
 
     return null;
   }
 
   Response _badRequest(String message) => Response.badRequest(
-    body: {'message': message},
+    body: jsonEncode({'message': message}),
     headers: _contentTypeApplicationJSONHeader,
   );
 }

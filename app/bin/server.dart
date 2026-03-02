@@ -1,9 +1,9 @@
 import 'dart:io';
 
+import 'package:dart_backend_tech_test/src/core/middleware/auth.dart';
+import 'package:dart_backend_tech_test/src/core/middleware/logging.dart';
+import 'package:dart_backend_tech_test/src/core/middleware/rate_limit.dart';
 import 'package:dart_backend_tech_test/src/core/routing/app_router.dart';
-import 'package:dart_backend_tech_test/src/middleware/auth.dart';
-import 'package:dart_backend_tech_test/src/middleware/logging.dart';
-import 'package:dart_backend_tech_test/src/middleware/rate_limit.dart';
 import 'package:shelf/shelf.dart';
 import 'package:shelf/shelf_io.dart' as io;
 

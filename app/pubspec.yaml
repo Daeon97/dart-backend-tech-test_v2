@@ -15,7 +15,6 @@ dependencies:
   drift: ^2.32.0
   sqlite3: ^3.1.6
   json_annotation: ^4.11.0
-  logger: ^2.6.2
 
 dev_dependencies:
   test: ^1.24.9
