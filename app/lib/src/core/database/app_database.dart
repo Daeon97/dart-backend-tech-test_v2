@@ -2,7 +2,6 @@ import 'dart:io';
 
 import 'package:drift/drift.dart';
 import 'package:drift/native.dart';
-import 'package:uuid/uuid.dart';
 
 import '../../features/note/data/tables/note_table.dart';
 

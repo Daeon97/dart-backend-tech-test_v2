@@ -2,7 +2,6 @@ import 'package:json_annotation/json_annotation.dart';
 
 import '../../../../core/database/app_database.dart';
 import '../../../../core/utils/converters/date_time_converter.dart';
-import '../tables/note_table.dart';
 
 part 'note_d_t_o.g.dart';
 
