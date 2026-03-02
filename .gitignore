@@ -1,5 +1,5 @@
 # Dart
-.dart_tool/
+**/.dart_tool/
 .packages
 .build/
 
@@ -17,6 +17,9 @@ doc/api/
 
 # Mac
 .DS_Store
+
+# Database File
+app/data/
 
 
 

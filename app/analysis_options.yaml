@@ -1,7 +1,9 @@
-include: package:lints/recommended.yaml
+include: package:very_good_analysis/analysis_options.yaml
 
 linter:
   rules:
-    - avoid_dynamic_calls
-    - prefer_final_locals
-    - always_declare_return_types
+    avoid_dynamic_calls: true
+    prefer_final_locals: true
+    always_declare_return_types: true
+    prefer_relative_imports: true
+    always_use_package_imports: false
